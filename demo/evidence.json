@@ -1,0 +1,5012 @@
+[
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Overview",
+    "Attribute": "Overview",
+    "Value": "Aetina Mini Series palm-sized carrier board + Jetson Orin NX 8GB (Super Mode) platform, 117 TOPS, 1x GbE + 2x GbE PoE PSE (802.3af, 30W total), 2x 4-lane MIPI CSI-2, HDMI 2.0, 3x USB Type-A + OTG Type-C, CAN FD, RS-232/422/485, 7x GPIO, M.2 B/E/M-key with 128GB NVMe, 12-24 VDC, -25 to +80 °C.",
+    "Raw Extracted Value": "Aetina Mini Series palm-sized carrier board + Jetson Orin NX 8GB (Super Mode) platform, 117 TOPS, 1x GbE + 2x GbE PoE PSE (802.3af, 30W total), 2x 4-lane MIPI CSI-2, HDMI 2.0, 3x USB Type-A + OTG Type-C, CAN FD, RS-232/422/485, 7x GPIO, M.2 B/E/M-key with 128GB NVMe, 12-24 VDC, -25 to +80 °C.",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PDF text layer"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "I/O",
+    "Attribute": "PoE",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "I/O",
+    "Attribute": "HDMI",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "I/O",
+    "Attribute": "CAN Bus",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "I/O",
+    "Attribute": "M.2 Slot",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "I/O",
+    "Attribute": "M.2 Slots (Key / Size)",
+    "Value": "B-key 3052, E-key 2230, M-key 2242",
+    "Raw Extracted Value": "B-key 3052, E-key 2230, M-key 2242",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "I/O",
+    "Attribute": "SIM Slot",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "I/O",
+    "Attribute": "USB Ports",
+    "Value": "4",
+    "Raw Extracted Value": "4",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "I/O",
+    "Attribute": "Digital IO",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "I/O",
+    "Attribute": "Serial COM",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "I/O",
+    "Attribute": "MIPI Camera Inputs",
+    "Value": "2",
+    "Raw Extracted Value": "2",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "I/O",
+    "Attribute": "M.2 Slot Count",
+    "Value": "3",
+    "Raw Extracted Value": "3",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "I/O",
+    "Attribute": "CAN Port Count",
+    "Value": "1",
+    "Raw Extracted Value": "1",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "I/O",
+    "Attribute": "Ethernet Ports",
+    "Value": "3",
+    "Raw Extracted Value": "3",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "I/O",
+    "Attribute": "PoE Port Count",
+    "Value": "2",
+    "Raw Extracted Value": "2",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "I/O",
+    "Attribute": "Digital I/O Channels (Total)",
+    "Value": "7",
+    "Raw Extracted Value": "7",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "I/O",
+    "Attribute": "Serial Port Count",
+    "Value": "1",
+    "Raw Extracted Value": "1",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "I/O",
+    "Attribute": "Max Ethernet Speed",
+    "Value": "1GbE",
+    "Raw Extracted Value": "1GbE",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Power",
+    "Attribute": "PoE Standard",
+    "Value": "802.3af",
+    "Raw Extracted Value": "802.3af",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Power",
+    "Attribute": "Power Input",
+    "Value": "12–24 V",
+    "Raw Extracted Value": "12–24 V",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Power",
+    "Attribute": "PoE Total Power Budget (W)",
+    "Value": "30 W",
+    "Raw Extracted Value": "30 W",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Power",
+    "Attribute": "Max Power Consumption",
+    "Value": "78 W",
+    "Raw Extracted Value": "78 W",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Memory",
+    "Attribute": "Memory",
+    "Value": "8 GB",
+    "Raw Extracted Value": "8 GB",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Storage",
+    "Attribute": "Onboard Storage",
+    "Value": "128 GB",
+    "Raw Extracted Value": "128 GB",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Thermal",
+    "Attribute": "Max Operating Temp (device)",
+    "Value": "80 °C",
+    "Raw Extracted Value": "80 °C",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Thermal",
+    "Attribute": "Min Operating Temp (device)",
+    "Value": "-25 °C",
+    "Raw Extracted Value": "-25 °C",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Thermal",
+    "Attribute": "Operating Temp Condition",
+    "Value": "Depends on power mode",
+    "Raw Extracted Value": "Depends on power mode",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Identity",
+    "Attribute": "Manufacturer",
+    "Value": "Aetina",
+    "Raw Extracted Value": "Aetina",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Identity",
+    "Attribute": "Product Line",
+    "Value": "Mini Series",
+    "Raw Extracted Value": "Mini Series",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Identity",
+    "Attribute": "Lifecycle Status",
+    "Value": "Active",
+    "Raw Extracted Value": "Active",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Software",
+    "Attribute": "SDK Support",
+    "Value": "JetPack 6.2",
+    "Raw Extracted Value": "JetPack 6.2",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Ecosystem",
+    "Attribute": "Partner Programs",
+    "Value": "NVIDIA Jetson Partner Network",
+    "Raw Extracted Value": "NVIDIA Jetson Partner Network",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Compliance",
+    "Attribute": "Certifications",
+    "Value": "CE, FCC Class A, UKCA",
+    "Raw Extracted Value": "CE, FCC Class A, UKCA",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Mechanical",
+    "Attribute": "Weight",
+    "Value": "164 g",
+    "Raw Extracted Value": "164 g",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Mechanical",
+    "Attribute": "Shock Rating",
+    "Value": "10 G, IEC 60068-2-27, half sine, 11 ms duration",
+    "Raw Extracted Value": "10 G, IEC 60068-2-27, half sine, 11 ms duration",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Mechanical",
+    "Attribute": "Dimensions",
+    "Value": "128 × 96.75 × 27.44 mm",
+    "Raw Extracted Value": "128 × 96.75 × 27.44 mm",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Mechanical",
+    "Attribute": "Vibration Rating",
+    "Value": "1 Grms, IEC 60068-2-64, random, 5 ~ 500 Hz, 1 hr/axis",
+    "Raw Extracted Value": "1 Grms, IEC 60068-2-64, random, 5 ~ 500 Hz, 1 hr/axis",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Performance",
+    "Attribute": "Max AI Performance (TOPS)",
+    "Value": "70 TOPS",
+    "Raw Extracted Value": "70 TOPS",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Performance",
+    "Attribute": "Max FP32 TFLOPS",
+    "Value": "1.56 TFLOPS",
+    "Raw Extracted Value": "1.56 TFLOPS",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Performance",
+    "Attribute": "Max AI Performance, Super mode (TOPS)",
+    "Value": "117 TOPS",
+    "Raw Extracted Value": "117 TOPS",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Performance",
+    "Attribute": "Max FP32 TFLOPS, Super mode",
+    "Value": "2.4 TFLOPS",
+    "Raw Extracted Value": "2.4 TFLOPS",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Connectivity",
+    "Attribute": "WiFi/Bluetooth",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Connectivity",
+    "Attribute": "Cellular",
+    "Value": "5G",
+    "Raw Extracted Value": "5G",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Modules",
+    "Value": "Jetson Orin NX 8GB",
+    "Raw Extracted Value": "Jetson Orin NX 8GB",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Platforms",
+    "Value": "NVIDIA Jetson",
+    "Raw Extracted Value": "NVIDIA Jetson",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Module Families",
+    "Value": "Jetson Orin NX",
+    "Raw Extracted Value": "Jetson Orin NX",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "AIB-MN33-S1",
+    "Spec Type": "Environmental",
+    "Attribute": "Humidity Rating",
+    "Value": "95% @ 40°C (104°F) (non-condensing)",
+    "Raw Extracted Value": "95% @ 40°C (104°F) (non-condensing)",
+    "Source File": "Aetina_AIB_MN33_S1_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "Overview",
+    "Attribute": "Overview",
+    "Value": "AI Blox BLOX edge AI system; supported Jetson families: Jetson Nano; cooling: Fanless.",
+    "Raw Extracted Value": "AI Blox BLOX edge AI system; supported Jetson families: Jetson Nano; cooling: Fanless.",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PDF text layer"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "I/O",
+    "Attribute": "PoE",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "I/O",
+    "Attribute": "HDMI",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "I/O",
+    "Attribute": "mPCIe",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "I/O",
+    "Attribute": "CAN Bus",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "I/O",
+    "Attribute": "M.2 Slot",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "I/O",
+    "Attribute": "SIM Slot",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "I/O",
+    "Attribute": "USB Ports",
+    "Value": "1",
+    "Raw Extracted Value": "1",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "I/O",
+    "Attribute": "Digital IO",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "I/O",
+    "Attribute": "SD/TF Card",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "I/O",
+    "Attribute": "CAN Port Count",
+    "Value": "1",
+    "Raw Extracted Value": "1",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "I/O",
+    "Attribute": "Ethernet Ports",
+    "Value": "1",
+    "Raw Extracted Value": "1",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "I/O",
+    "Attribute": "Mini-PCIe Slot Count",
+    "Value": "1",
+    "Raw Extracted Value": "1",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "I/O",
+    "Attribute": "Digital I/O Channels (Total)",
+    "Value": "12",
+    "Raw Extracted Value": "12",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "I/O",
+    "Attribute": "Max Ethernet Speed",
+    "Value": "1GbE",
+    "Raw Extracted Value": "1GbE",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "Power",
+    "Attribute": "Power Input",
+    "Value": "12–24 V",
+    "Raw Extracted Value": "12–24 V",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "Storage",
+    "Attribute": "Onboard Storage",
+    "Value": "16 GB",
+    "Raw Extracted Value": "16 GB",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "Thermal",
+    "Attribute": "Cooling",
+    "Value": "Fanless",
+    "Raw Extracted Value": "Fanless",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "Thermal",
+    "Attribute": "Max Operating Temp (device)",
+    "Value": "60 °C",
+    "Raw Extracted Value": "60 °C",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "Thermal",
+    "Attribute": "Min Operating Temp (device)",
+    "Value": "-25 °C",
+    "Raw Extracted Value": "-25 °C",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "Identity",
+    "Attribute": "Manufacturer",
+    "Value": "AI Blox",
+    "Raw Extracted Value": "AI Blox",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "Identity",
+    "Attribute": "Product Line",
+    "Value": "BLOX",
+    "Raw Extracted Value": "BLOX",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "Ecosystem",
+    "Attribute": "Marketplace Listings",
+    "Value": "NVIDIA Jetson Marketplace",
+    "Raw Extracted Value": "NVIDIA Jetson Marketplace",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "Ecosystem",
+    "Attribute": "Partner Programs",
+    "Value": "NVIDIA Jetson Partner Network",
+    "Raw Extracted Value": "NVIDIA Jetson Partner Network",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "Compliance",
+    "Attribute": "Certifications",
+    "Value": "CE",
+    "Raw Extracted Value": "CE",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "Mechanical",
+    "Attribute": "Weight",
+    "Value": "700 g",
+    "Raw Extracted Value": "700 g",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "Mechanical",
+    "Attribute": "IP Rating",
+    "Value": "IP67",
+    "Raw Extracted Value": "IP67",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "Mechanical",
+    "Attribute": "Shock Rating",
+    "Value": "EN 60068-2-6/EN 60068-2-27",
+    "Raw Extracted Value": "EN 60068-2-6/EN 60068-2-27",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "Mechanical",
+    "Attribute": "Dimensions",
+    "Value": "115 × 41 × 227.2 mm",
+    "Raw Extracted Value": "115 × 41 × 227.2 mm",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "Mechanical",
+    "Attribute": "Vibration Rating",
+    "Value": "EN 60068-2-6/EN 60068-2-27",
+    "Raw Extracted Value": "EN 60068-2-6/EN 60068-2-27",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "Performance",
+    "Attribute": "Max FP32 TFLOPS",
+    "Value": "0.236 TFLOPS",
+    "Raw Extracted Value": "0.236 TFLOPS",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "Connectivity",
+    "Attribute": "WiFi/Bluetooth",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "Connectivity",
+    "Attribute": "Cellular",
+    "Value": "4G/LTE",
+    "Raw Extracted Value": "4G/LTE",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Platforms",
+    "Value": "NVIDIA Jetson",
+    "Raw Extracted Value": "NVIDIA Jetson",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Blox - MX1010-1",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Module Families",
+    "Value": "Jetson Nano",
+    "Raw Extracted Value": "Jetson Nano",
+    "Source File": "AI_Blox_Blox_MX1010_1_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Overview",
+    "Attribute": "Overview",
+    "Value": "Neousys NRU-120S belongs to NRU-120S Series and lists these compliance or environmental test references: CE, FCC Class A, EN 55032, EN 55035, MIL-STD-810G.",
+    "Raw Extracted Value": "Neousys NRU-120S belongs to NRU-120S Series and lists these compliance or environmental test references: CE, FCC Class A, EN 55032, EN 55035, MIL-STD-810G.",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PDF text layer"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "I/O",
+    "Attribute": "PoE",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "I/O",
+    "Attribute": "mPCIe",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "I/O",
+    "Attribute": "CAN Bus",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "I/O",
+    "Attribute": "M.2 Slot",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "I/O",
+    "Attribute": "M.2 Slots (Key / Size)",
+    "Value": "M-key 2280",
+    "Raw Extracted Value": "M-key 2280",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "I/O",
+    "Attribute": "SIM Slot",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "I/O",
+    "Attribute": "USB Ports",
+    "Value": "4",
+    "Raw Extracted Value": "4",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "I/O",
+    "Attribute": "Digital IO",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "I/O",
+    "Attribute": "Serial COM",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "I/O",
+    "Attribute": "DisplayPort",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "I/O",
+    "Attribute": "PCIe Max Generation",
+    "Value": "3",
+    "Raw Extracted Value": "3",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "I/O",
+    "Attribute": "M.2 Slot Count",
+    "Value": "1",
+    "Raw Extracted Value": "1",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "I/O",
+    "Attribute": "CAN Port Count",
+    "Value": "1",
+    "Raw Extracted Value": "1",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "I/O",
+    "Attribute": "Ethernet Ports",
+    "Value": "4",
+    "Raw Extracted Value": "4",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "I/O",
+    "Attribute": "PoE Port Count",
+    "Value": "4",
+    "Raw Extracted Value": "4",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "I/O",
+    "Attribute": "Mini-PCIe Slot Count",
+    "Value": "1",
+    "Raw Extracted Value": "1",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "I/O",
+    "Attribute": "Digital I/O Channels (Total)",
+    "Value": "7",
+    "Raw Extracted Value": "7",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "I/O",
+    "Attribute": "Serial Port Count",
+    "Value": "1",
+    "Raw Extracted Value": "1",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "I/O",
+    "Attribute": "Max Ethernet Speed",
+    "Value": "1GbE",
+    "Raw Extracted Value": "1GbE",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "I/O",
+    "Attribute": "Digital Input Channels",
+    "Value": "3",
+    "Raw Extracted Value": "3",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "I/O",
+    "Attribute": "Digital Output Channels",
+    "Value": "4",
+    "Raw Extracted Value": "4",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Power",
+    "Attribute": "PoE Standard",
+    "Value": "802.3at",
+    "Raw Extracted Value": "802.3at",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Power",
+    "Attribute": "Power Input",
+    "Value": "8–35 V",
+    "Raw Extracted Value": "8–35 V",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Power",
+    "Attribute": "Max Power Consumption",
+    "Value": "30 W",
+    "Raw Extracted Value": "30 W",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Memory",
+    "Attribute": "Memory",
+    "Value": "32 GB",
+    "Raw Extracted Value": "32 GB",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Storage",
+    "Attribute": "Onboard Storage",
+    "Value": "32 GB",
+    "Raw Extracted Value": "32 GB",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Storage",
+    "Attribute": "2.5\" Drive Bays",
+    "Value": "2",
+    "Raw Extracted Value": "2",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Thermal",
+    "Attribute": "Cooling",
+    "Value": "Fan/Fanless",
+    "Raw Extracted Value": "Fan/Fanless",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Thermal",
+    "Attribute": "Max Operating Temp (device)",
+    "Value": "70 °C",
+    "Raw Extracted Value": "70 °C",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Thermal",
+    "Attribute": "Min Operating Temp (device)",
+    "Value": "-25 °C",
+    "Raw Extracted Value": "-25 °C",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Thermal",
+    "Attribute": "Operating Temp Condition",
+    "Value": "Depends on power mode, Depends on installed peripherals",
+    "Raw Extracted Value": "Depends on power mode, Depends on installed peripherals",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Identity",
+    "Attribute": "Manufacturer",
+    "Value": "Neousys",
+    "Raw Extracted Value": "Neousys",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Identity",
+    "Attribute": "Product Line",
+    "Value": "NRU-120S Series",
+    "Raw Extracted Value": "NRU-120S Series",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Identity",
+    "Attribute": "Lifecycle Status",
+    "Value": "EOL",
+    "Raw Extracted Value": "EOL",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Software",
+    "Attribute": "SDK Support",
+    "Value": "JetPack 4.4",
+    "Raw Extracted Value": "JetPack 4.4",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Ecosystem",
+    "Attribute": "Marketplace Listings",
+    "Value": "NVIDIA Jetson Marketplace",
+    "Raw Extracted Value": "NVIDIA Jetson Marketplace",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Ecosystem",
+    "Attribute": "Partner Programs",
+    "Value": "NVIDIA Jetson Partner Network",
+    "Raw Extracted Value": "NVIDIA Jetson Partner Network",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Compliance",
+    "Attribute": "Certifications",
+    "Value": "CE, FCC Class A, EN 55032, EN 55035, MIL-STD-810G",
+    "Raw Extracted Value": "CE, FCC Class A, EN 55032, EN 55035, MIL-STD-810G",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Mechanical",
+    "Attribute": "Weight",
+    "Value": "2,700 g",
+    "Raw Extracted Value": "2,700 g",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Mechanical",
+    "Attribute": "Shock Rating",
+    "Value": "MIL-STD-810G, Method 516.7, Procedure I",
+    "Raw Extracted Value": "MIL-STD-810G, Method 516.7, Procedure I",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Mechanical",
+    "Attribute": "Dimensions",
+    "Value": "173 × 230 × 66 mm",
+    "Raw Extracted Value": "173 × 230 × 66 mm",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Mechanical",
+    "Attribute": "Mounting Type",
+    "Value": "Wall mount",
+    "Raw Extracted Value": "Wall mount",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Mechanical",
+    "Attribute": "Vibration Rating",
+    "Value": "MIL-STD-810G, Method 514.7, Category 4",
+    "Raw Extracted Value": "MIL-STD-810G, Method 514.7, Category 4",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Performance",
+    "Attribute": "Max AI Performance (TOPS)",
+    "Value": "22 TOPS",
+    "Raw Extracted Value": "22 TOPS",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Performance",
+    "Attribute": "AI Performance Basis",
+    "Value": "INT8 TOPS (dense)",
+    "Raw Extracted Value": "INT8 TOPS (dense)",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Performance",
+    "Attribute": "Max FP32 TFLOPS",
+    "Value": "1.41 TFLOPS",
+    "Raw Extracted Value": "1.41 TFLOPS",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Connectivity",
+    "Attribute": "WiFi/Bluetooth",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Connectivity",
+    "Attribute": "Cellular",
+    "Value": "4G/LTE",
+    "Raw Extracted Value": "4G/LTE",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Modules",
+    "Value": "Jetson AGX Xavier 32GB",
+    "Raw Extracted Value": "Jetson AGX Xavier 32GB",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Platforms",
+    "Value": "NVIDIA Jetson",
+    "Raw Extracted Value": "NVIDIA Jetson",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Module Families",
+    "Value": "Jetson AGX Xavier",
+    "Raw Extracted Value": "Jetson AGX Xavier",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "NRU-120S",
+    "Spec Type": "Environmental",
+    "Attribute": "Humidity Rating",
+    "Value": "10%~90%, non-condensing",
+    "Raw Extracted Value": "10%~90%, non-condensing",
+    "Source File": "Neousys_NRU_120S_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX Orin 700",
+    "Spec Type": "Source metadata",
+    "Attribute": "Manufacturer",
+    "Value": "NVIDIA (inferred from source filename)",
+    "Raw Extracted Value": "NVIDIA (inferred from source filename)",
+    "Source File": "NVIDIA_IGX_Orin_700_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "Filename convention; verify"
+  },
+  {
+    "Product Name": "IGX Orin 700",
+    "Spec Type": "Overview",
+    "Attribute": "Overview",
+    "Value": "IGX Orin MicroATX board kit with dGPU support, functional safety, integrated dual 100Gb/s ConnectX-7 and BMC; up to 1705 TOPS, 64GB LPDDR5 with ECC, up to 125 W without dGPU, 10-year lifecycle (until 2033).",
+    "Raw Extracted Value": "IGX Orin MicroATX board kit with dGPU support, functional safety, integrated dual 100Gb/s ConnectX-7 and BMC; up to 1705 TOPS, 64GB LPDDR5 with ECC, up to 125 W without dGPU, 10-year lifecycle (until 2033).",
+    "Source File": "NVIDIA_IGX_Orin_700_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PDF text layer"
+  },
+  {
+    "Product Name": "IGX Orin 700",
+    "Spec Type": "Memory",
+    "Attribute": "Memory",
+    "Value": "64 GB",
+    "Raw Extracted Value": "64 GB",
+    "Source File": "NVIDIA_IGX_Orin_700_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX Orin 700",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Type",
+    "Value": "LPDDR5",
+    "Raw Extracted Value": "LPDDR5",
+    "Source File": "NVIDIA_IGX_Orin_700_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX Orin 700",
+    "Spec Type": "Compute",
+    "Attribute": "CPU Cores",
+    "Value": "12",
+    "Raw Extracted Value": "12",
+    "Source File": "NVIDIA_IGX_Orin_700_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX Orin 700",
+    "Spec Type": "Compute",
+    "Attribute": "Tensor Cores",
+    "Value": "64",
+    "Raw Extracted Value": "64",
+    "Source File": "NVIDIA_IGX_Orin_700_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX Orin 700",
+    "Spec Type": "Compute",
+    "Attribute": "GPU CUDA Cores",
+    "Value": "2,048",
+    "Raw Extracted Value": "2,048",
+    "Source File": "NVIDIA_IGX_Orin_700_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX Orin 700",
+    "Spec Type": "Compute",
+    "Attribute": "GPU Architecture",
+    "Value": "Ampere",
+    "Raw Extracted Value": "Ampere",
+    "Source File": "NVIDIA_IGX_Orin_700_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX Orin 700",
+    "Spec Type": "Identity",
+    "Attribute": "Device Type",
+    "Value": "Board Kit",
+    "Raw Extracted Value": "Board Kit",
+    "Source File": "NVIDIA_IGX_Orin_700_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX Orin 700",
+    "Spec Type": "Performance",
+    "Attribute": "Max AI Performance (TOPS)",
+    "Value": "1,705 TOPS",
+    "Raw Extracted Value": "1,705 TOPS",
+    "Source File": "NVIDIA_IGX_Orin_700_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX Orin 700",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Platforms",
+    "Value": "NVIDIA IGX",
+    "Raw Extracted Value": "NVIDIA IGX",
+    "Source File": "NVIDIA_IGX_Orin_700_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX Orin 700",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Module Families",
+    "Value": "IGX Orin",
+    "Raw Extracted Value": "IGX Orin",
+    "Source File": "NVIDIA_IGX_Orin_700_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX T5000",
+    "Spec Type": "Source metadata",
+    "Attribute": "Manufacturer",
+    "Value": "NVIDIA (inferred from source filename)",
+    "Raw Extracted Value": "NVIDIA (inferred from source filename)",
+    "Source File": "NVIDIA_IGX_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "Filename convention; verify"
+  },
+  {
+    "Product Name": "IGX T5000",
+    "Spec Type": "Overview",
+    "Attribute": "Overview",
+    "Value": "IGX Thor system-on-module (P/N 900-23834-0080-000) for custom carrier boards with optional functional safety; a separate SKU from Jetson T5000 (P/N 900-13834-0080-001) but form-factor and pin-compatible with it. 2070 FP4 TFLOPS (sparse), 2560-core Blackwell GPU, 14-core Neoverse-V3AE, 128GB LPDDR5X, 4x 25GbE, 699-pin B2B, 40-130 W; no dGPU support (use IGX T7000).",
+    "Raw Extracted Value": "IGX Thor system-on-module (P/N 900-23834-0080-000) for custom carrier boards with optional functional safety; a separate SKU from Jetson T5000 (P/N 900-13834-0080-001) but form-factor and pin-compatible with it. 2070 FP4 TFLOPS (sparse), 2560-core Blackwell GPU, 14-core Neoverse-V3AE, 128GB LPDDR5X, 4x 25GbE, 699-pin B2B, 40-130 W; no dGPU support (use IGX T7000).",
+    "Source File": "NVIDIA_IGX_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PDF text layer"
+  },
+  {
+    "Product Name": "IGX T5000",
+    "Spec Type": "Power",
+    "Attribute": "Power Envelope",
+    "Value": "40–130 W",
+    "Raw Extracted Value": "40–130 W",
+    "Source File": "NVIDIA_IGX_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX T5000",
+    "Spec Type": "Memory",
+    "Attribute": "Memory",
+    "Value": "128 GB",
+    "Raw Extracted Value": "128 GB",
+    "Source File": "NVIDIA_IGX_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX T5000",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Type",
+    "Value": "LPDDR5X",
+    "Raw Extracted Value": "LPDDR5X",
+    "Source File": "NVIDIA_IGX_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX T5000",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Bandwidth (GB/s)",
+    "Value": "273",
+    "Raw Extracted Value": "273",
+    "Source File": "NVIDIA_IGX_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX T5000",
+    "Spec Type": "Compute",
+    "Attribute": "CPU Cores",
+    "Value": "14",
+    "Raw Extracted Value": "14",
+    "Source File": "NVIDIA_IGX_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX T5000",
+    "Spec Type": "Compute",
+    "Attribute": "GPU CUDA Cores",
+    "Value": "2,560",
+    "Raw Extracted Value": "2,560",
+    "Source File": "NVIDIA_IGX_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX T5000",
+    "Spec Type": "Compute",
+    "Attribute": "GPU Architecture",
+    "Value": "Blackwell",
+    "Raw Extracted Value": "Blackwell",
+    "Source File": "NVIDIA_IGX_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX T5000",
+    "Spec Type": "Identity",
+    "Attribute": "Device Type",
+    "Value": "System-on-Module",
+    "Raw Extracted Value": "System-on-Module",
+    "Source File": "NVIDIA_IGX_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX T5000",
+    "Spec Type": "Mechanical",
+    "Attribute": "Form Factor",
+    "Value": "699-pin B2B (100x87mm)",
+    "Raw Extracted Value": "699-pin B2B (100x87mm)",
+    "Source File": "NVIDIA_IGX_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX T5000",
+    "Spec Type": "Performance",
+    "Attribute": "Max FP4 AI Performance (TFLOPS)",
+    "Value": "2,070 TFLOPS",
+    "Raw Extracted Value": "2,070 TFLOPS",
+    "Source File": "NVIDIA_IGX_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX T5000",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Platforms",
+    "Value": "NVIDIA IGX",
+    "Raw Extracted Value": "NVIDIA IGX",
+    "Source File": "NVIDIA_IGX_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX T5000",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Module Families",
+    "Value": "IGX Thor",
+    "Raw Extracted Value": "IGX Thor",
+    "Source File": "NVIDIA_IGX_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX Thor Developer Kit Mini",
+    "Spec Type": "Source metadata",
+    "Attribute": "Manufacturer",
+    "Value": "NVIDIA (inferred from source filename)",
+    "Raw Extracted Value": "NVIDIA (inferred from source filename)",
+    "Source File": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "Filename convention; verify"
+  },
+  {
+    "Product Name": "IGX Thor Developer Kit Mini",
+    "Spec Type": "Overview",
+    "Attribute": "Overview",
+    "Value": "Compact IGX Thor development kit for robotic safety built on the IGX T5000 module; 2070 FP4 TFLOPS (sparse), 128GB LPDDR5X, QSFP28 4x25GbE, 5GbE RJ45, Wi-Fi 6E, safety MCU, 40-130 W. Size 243.19 x 112.40 x 56.88 mm (height includes feet, carrier board, module and thermal solution).",
+    "Raw Extracted Value": "Compact IGX Thor development kit for robotic safety built on the IGX T5000 module; 2070 FP4 TFLOPS (sparse), 128GB LPDDR5X, QSFP28 4x25GbE, 5GbE RJ45, Wi-Fi 6E, safety MCU, 40-130 W. Size 243.19 x 112.40 x 56.88 mm (height includes feet, carrier board, module and thermal solution).",
+    "Source File": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PDF text layer"
+  },
+  {
+    "Product Name": "IGX Thor Developer Kit Mini",
+    "Spec Type": "I/O",
+    "Attribute": "SFP/QSFP Ports",
+    "Value": "1",
+    "Raw Extracted Value": "1",
+    "Source File": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX Thor Developer Kit Mini",
+    "Spec Type": "I/O",
+    "Attribute": "Max Ethernet Speed",
+    "Value": "25GbE",
+    "Raw Extracted Value": "25GbE",
+    "Source File": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX Thor Developer Kit Mini",
+    "Spec Type": "Power",
+    "Attribute": "Power Envelope",
+    "Value": "40–130 W",
+    "Raw Extracted Value": "40–130 W",
+    "Source File": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX Thor Developer Kit Mini",
+    "Spec Type": "Memory",
+    "Attribute": "Memory",
+    "Value": "128 GB",
+    "Raw Extracted Value": "128 GB",
+    "Source File": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX Thor Developer Kit Mini",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Type",
+    "Value": "LPDDR5X",
+    "Raw Extracted Value": "LPDDR5X",
+    "Source File": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX Thor Developer Kit Mini",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Bandwidth (GB/s)",
+    "Value": "273",
+    "Raw Extracted Value": "273",
+    "Source File": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX Thor Developer Kit Mini",
+    "Spec Type": "Compute",
+    "Attribute": "CPU Cores",
+    "Value": "14",
+    "Raw Extracted Value": "14",
+    "Source File": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX Thor Developer Kit Mini",
+    "Spec Type": "Compute",
+    "Attribute": "GPU CUDA Cores",
+    "Value": "2,560",
+    "Raw Extracted Value": "2,560",
+    "Source File": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX Thor Developer Kit Mini",
+    "Spec Type": "Compute",
+    "Attribute": "GPU Architecture",
+    "Value": "Blackwell",
+    "Raw Extracted Value": "Blackwell",
+    "Source File": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX Thor Developer Kit Mini",
+    "Spec Type": "Identity",
+    "Attribute": "Device Type",
+    "Value": "Developer Kit",
+    "Raw Extracted Value": "Developer Kit",
+    "Source File": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX Thor Developer Kit Mini",
+    "Spec Type": "Mechanical",
+    "Attribute": "Form Factor",
+    "Value": "699-pin B2B (100x87mm)",
+    "Raw Extracted Value": "699-pin B2B (100x87mm)",
+    "Source File": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX Thor Developer Kit Mini",
+    "Spec Type": "Mechanical",
+    "Attribute": "Dimensions",
+    "Value": "243.19 × 112.4 × 56.88 mm",
+    "Raw Extracted Value": "243.19 × 112.4 × 56.88 mm",
+    "Source File": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX Thor Developer Kit Mini",
+    "Spec Type": "Performance",
+    "Attribute": "Max FP4 AI Performance (TFLOPS)",
+    "Value": "2,070 TFLOPS",
+    "Raw Extracted Value": "2,070 TFLOPS",
+    "Source File": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX Thor Developer Kit Mini",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Platforms",
+    "Value": "NVIDIA IGX",
+    "Raw Extracted Value": "NVIDIA IGX",
+    "Source File": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "IGX Thor Developer Kit Mini",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Module Families",
+    "Value": "IGX Thor",
+    "Raw Extracted Value": "IGX Thor",
+    "Source File": "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 32GB",
+    "Spec Type": "Source metadata",
+    "Attribute": "Manufacturer",
+    "Value": "NVIDIA (inferred from source filename)",
+    "Raw Extracted Value": "NVIDIA (inferred from source filename)",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "Filename convention; verify"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 32GB",
+    "Spec Type": "Overview",
+    "Attribute": "Overview",
+    "Value": "Ampere SoM; up to 200 INT8 TOPS (sparse), 1792 CUDA + 56 Tensor cores, 8-core Cortex-A78AE, 32GB LPDDR5, 15–40W.",
+    "Raw Extracted Value": "Ampere SoM; up to 200 INT8 TOPS (sparse), 1792 CUDA + 56 Tensor cores, 8-core Cortex-A78AE, 32GB LPDDR5, 15–40W.",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PDF text layer"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 32GB",
+    "Spec Type": "Power",
+    "Attribute": "Power Envelope",
+    "Value": "15–40 W",
+    "Raw Extracted Value": "15–40 W",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 32GB",
+    "Spec Type": "Power",
+    "Attribute": "Power Envelope, Super mode",
+    "Value": "15–60 W",
+    "Raw Extracted Value": "15–60 W",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 32GB",
+    "Spec Type": "Memory",
+    "Attribute": "Memory",
+    "Value": "32 GB",
+    "Raw Extracted Value": "32 GB",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 32GB",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Type",
+    "Value": "LPDDR5",
+    "Raw Extracted Value": "LPDDR5",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 32GB",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Bandwidth (GB/s)",
+    "Value": "204.8",
+    "Raw Extracted Value": "204.8",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 32GB",
+    "Spec Type": "Compute",
+    "Attribute": "CPU Cores",
+    "Value": "8",
+    "Raw Extracted Value": "8",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 32GB",
+    "Spec Type": "Compute",
+    "Attribute": "Tensor Cores",
+    "Value": "56",
+    "Raw Extracted Value": "56",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 32GB",
+    "Spec Type": "Compute",
+    "Attribute": "NVDLA Engines",
+    "Value": "2",
+    "Raw Extracted Value": "2",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 32GB",
+    "Spec Type": "Compute",
+    "Attribute": "GPU CUDA Cores",
+    "Value": "1,792",
+    "Raw Extracted Value": "1,792",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 32GB",
+    "Spec Type": "Compute",
+    "Attribute": "GPU Architecture",
+    "Value": "Ampere",
+    "Raw Extracted Value": "Ampere",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 32GB",
+    "Spec Type": "Thermal",
+    "Attribute": "Module Max TTP Temperature",
+    "Value": "80 °C",
+    "Raw Extracted Value": "80 °C",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 32GB",
+    "Spec Type": "Identity",
+    "Attribute": "Device Type",
+    "Value": "System-on-Module",
+    "Raw Extracted Value": "System-on-Module",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 32GB",
+    "Spec Type": "Mechanical",
+    "Attribute": "Form Factor",
+    "Value": "699-pin B2B (100x87mm)",
+    "Raw Extracted Value": "699-pin B2B (100x87mm)",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 32GB",
+    "Spec Type": "Performance",
+    "Attribute": "Max AI Performance (TOPS)",
+    "Value": "200 TOPS",
+    "Raw Extracted Value": "200 TOPS",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 32GB",
+    "Spec Type": "Performance",
+    "Attribute": "AI Performance Basis",
+    "Value": "INT8 TOPS (sparse, Base)",
+    "Raw Extracted Value": "INT8 TOPS (sparse, Base)",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 32GB",
+    "Spec Type": "Performance",
+    "Attribute": "Max FP32 TFLOPS",
+    "Value": "3.8 TFLOPS",
+    "Raw Extracted Value": "3.8 TFLOPS",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 32GB",
+    "Spec Type": "Performance",
+    "Attribute": "Max AI Performance, Super mode (TOPS)",
+    "Value": "241 TOPS",
+    "Raw Extracted Value": "241 TOPS",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 32GB",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Platforms",
+    "Value": "NVIDIA Jetson",
+    "Raw Extracted Value": "NVIDIA Jetson",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 32GB",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Module Families",
+    "Value": "Jetson AGX Orin",
+    "Raw Extracted Value": "Jetson AGX Orin",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 64GB",
+    "Spec Type": "Source metadata",
+    "Attribute": "Manufacturer",
+    "Value": "NVIDIA (inferred from source filename)",
+    "Raw Extracted Value": "NVIDIA (inferred from source filename)",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "Filename convention; verify"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 64GB",
+    "Spec Type": "Overview",
+    "Attribute": "Overview",
+    "Value": "Flagship Ampere SoM; up to 275 INT8 TOPS (sparse), 2048 CUDA + 64 Tensor cores, 12-core Cortex-A78AE, 64GB LPDDR5 (204.8 GB/s), dual NVDLA, 15–60W.",
+    "Raw Extracted Value": "Flagship Ampere SoM; up to 275 INT8 TOPS (sparse), 2048 CUDA + 64 Tensor cores, 12-core Cortex-A78AE, 64GB LPDDR5 (204.8 GB/s), dual NVDLA, 15–60W.",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PDF text layer"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 64GB",
+    "Spec Type": "Power",
+    "Attribute": "Power Envelope",
+    "Value": "15–60 W",
+    "Raw Extracted Value": "15–60 W",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 64GB",
+    "Spec Type": "Memory",
+    "Attribute": "Memory",
+    "Value": "64 GB",
+    "Raw Extracted Value": "64 GB",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 64GB",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Type",
+    "Value": "LPDDR5",
+    "Raw Extracted Value": "LPDDR5",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 64GB",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Bandwidth (GB/s)",
+    "Value": "204.8",
+    "Raw Extracted Value": "204.8",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 64GB",
+    "Spec Type": "Compute",
+    "Attribute": "CPU Cores",
+    "Value": "12",
+    "Raw Extracted Value": "12",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 64GB",
+    "Spec Type": "Compute",
+    "Attribute": "Tensor Cores",
+    "Value": "64",
+    "Raw Extracted Value": "64",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 64GB",
+    "Spec Type": "Compute",
+    "Attribute": "NVDLA Engines",
+    "Value": "2",
+    "Raw Extracted Value": "2",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 64GB",
+    "Spec Type": "Compute",
+    "Attribute": "GPU CUDA Cores",
+    "Value": "2,048",
+    "Raw Extracted Value": "2,048",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 64GB",
+    "Spec Type": "Compute",
+    "Attribute": "GPU Architecture",
+    "Value": "Ampere",
+    "Raw Extracted Value": "Ampere",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 64GB",
+    "Spec Type": "Thermal",
+    "Attribute": "Module Max TTP Temperature",
+    "Value": "80 °C",
+    "Raw Extracted Value": "80 °C",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 64GB",
+    "Spec Type": "Identity",
+    "Attribute": "Device Type",
+    "Value": "System-on-Module",
+    "Raw Extracted Value": "System-on-Module",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 64GB",
+    "Spec Type": "Mechanical",
+    "Attribute": "Form Factor",
+    "Value": "699-pin B2B (100x87mm)",
+    "Raw Extracted Value": "699-pin B2B (100x87mm)",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 64GB",
+    "Spec Type": "Performance",
+    "Attribute": "Max AI Performance (TOPS)",
+    "Value": "275 TOPS",
+    "Raw Extracted Value": "275 TOPS",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 64GB",
+    "Spec Type": "Performance",
+    "Attribute": "Max FP32 TFLOPS",
+    "Value": "5.3 TFLOPS",
+    "Raw Extracted Value": "5.3 TFLOPS",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 64GB",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Platforms",
+    "Value": "NVIDIA Jetson",
+    "Raw Extracted Value": "NVIDIA Jetson",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin 64GB",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Module Families",
+    "Value": "Jetson AGX Orin",
+    "Raw Extracted Value": "Jetson AGX Orin",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin Industrial",
+    "Spec Type": "Source metadata",
+    "Attribute": "Manufacturer",
+    "Value": "NVIDIA (inferred from source filename)",
+    "Raw Extracted Value": "NVIDIA (inferred from source filename)",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "Filename convention; verify"
+  },
+  {
+    "Product Name": "Jetson AGX Orin Industrial",
+    "Spec Type": "Overview",
+    "Attribute": "Overview",
+    "Value": "Industrial-grade Ampere SoM; up to 248 INT8 TOPS, 2048 CUDA + 64 Tensor cores, 64GB LPDDR5, extended temp, 15–75W; pin-compatible with AGX Orin.",
+    "Raw Extracted Value": "Industrial-grade Ampere SoM; up to 248 INT8 TOPS, 2048 CUDA + 64 Tensor cores, 64GB LPDDR5, extended temp, 15–75W; pin-compatible with AGX Orin.",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PDF text layer"
+  },
+  {
+    "Product Name": "Jetson AGX Orin Industrial",
+    "Spec Type": "Power",
+    "Attribute": "Power Envelope",
+    "Value": "15–75 W",
+    "Raw Extracted Value": "15–75 W",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin Industrial",
+    "Spec Type": "Memory",
+    "Attribute": "Memory",
+    "Value": "64 GB",
+    "Raw Extracted Value": "64 GB",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin Industrial",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Type",
+    "Value": "LPDDR5",
+    "Raw Extracted Value": "LPDDR5",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin Industrial",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Bandwidth (GB/s)",
+    "Value": "204.8",
+    "Raw Extracted Value": "204.8",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin Industrial",
+    "Spec Type": "Compute",
+    "Attribute": "CPU Cores",
+    "Value": "12",
+    "Raw Extracted Value": "12",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin Industrial",
+    "Spec Type": "Compute",
+    "Attribute": "Tensor Cores",
+    "Value": "64",
+    "Raw Extracted Value": "64",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin Industrial",
+    "Spec Type": "Compute",
+    "Attribute": "NVDLA Engines",
+    "Value": "2",
+    "Raw Extracted Value": "2",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin Industrial",
+    "Spec Type": "Compute",
+    "Attribute": "GPU CUDA Cores",
+    "Value": "2,048",
+    "Raw Extracted Value": "2,048",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin Industrial",
+    "Spec Type": "Compute",
+    "Attribute": "GPU Architecture",
+    "Value": "Ampere",
+    "Raw Extracted Value": "Ampere",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin Industrial",
+    "Spec Type": "Thermal",
+    "Attribute": "Module Max TTP Temperature",
+    "Value": "85 °C",
+    "Raw Extracted Value": "85 °C",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin Industrial",
+    "Spec Type": "Identity",
+    "Attribute": "Device Type",
+    "Value": "System-on-Module",
+    "Raw Extracted Value": "System-on-Module",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin Industrial",
+    "Spec Type": "Mechanical",
+    "Attribute": "Form Factor",
+    "Value": "699-pin B2B (100x87mm)",
+    "Raw Extracted Value": "699-pin B2B (100x87mm)",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin Industrial",
+    "Spec Type": "Performance",
+    "Attribute": "Max AI Performance (TOPS)",
+    "Value": "248 TOPS",
+    "Raw Extracted Value": "248 TOPS",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin Industrial",
+    "Spec Type": "Performance",
+    "Attribute": "Max FP32 TFLOPS",
+    "Value": "4.8 TFLOPS",
+    "Raw Extracted Value": "4.8 TFLOPS",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin Industrial",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Platforms",
+    "Value": "NVIDIA Jetson",
+    "Raw Extracted Value": "NVIDIA Jetson",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Orin Industrial",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Module Families",
+    "Value": "Jetson AGX Orin",
+    "Raw Extracted Value": "Jetson AGX Orin",
+    "Source File": "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Thor T5000",
+    "Spec Type": "Source metadata",
+    "Attribute": "Manufacturer",
+    "Value": "NVIDIA (inferred from source filename)",
+    "Raw Extracted Value": "NVIDIA (inferred from source filename)",
+    "Source File": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "Filename convention; verify"
+  },
+  {
+    "Product Name": "Jetson AGX Thor T5000",
+    "Spec Type": "Overview",
+    "Attribute": "Overview",
+    "Value": "Flagship Blackwell-generation SoM for physical AI/humanoid robotics; up to 2070 FP4 TFLOPS, 128GB LPDDR5X (273 GB/s), PCIe Gen5, 25GbE, dual NVDEC/NVENC, MIG-capable.",
+    "Raw Extracted Value": "Flagship Blackwell-generation SoM for physical AI/humanoid robotics; up to 2070 FP4 TFLOPS, 128GB LPDDR5X (273 GB/s), PCIe Gen5, 25GbE, dual NVDEC/NVENC, MIG-capable.",
+    "Source File": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PDF text layer"
+  },
+  {
+    "Product Name": "Jetson AGX Thor T5000",
+    "Spec Type": "Power",
+    "Attribute": "Power Envelope",
+    "Value": "40–130 W",
+    "Raw Extracted Value": "40–130 W",
+    "Source File": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Thor T5000",
+    "Spec Type": "Memory",
+    "Attribute": "Memory",
+    "Value": "128 GB",
+    "Raw Extracted Value": "128 GB",
+    "Source File": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Thor T5000",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Type",
+    "Value": "LPDDR5X",
+    "Raw Extracted Value": "LPDDR5X",
+    "Source File": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Thor T5000",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Bandwidth (GB/s)",
+    "Value": "273",
+    "Raw Extracted Value": "273",
+    "Source File": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Thor T5000",
+    "Spec Type": "Compute",
+    "Attribute": "CPU Cores",
+    "Value": "14",
+    "Raw Extracted Value": "14",
+    "Source File": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Thor T5000",
+    "Spec Type": "Compute",
+    "Attribute": "GPU CUDA Cores",
+    "Value": "2,560",
+    "Raw Extracted Value": "2,560",
+    "Source File": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Thor T5000",
+    "Spec Type": "Compute",
+    "Attribute": "GPU Architecture",
+    "Value": "Blackwell",
+    "Raw Extracted Value": "Blackwell",
+    "Source File": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Thor T5000",
+    "Spec Type": "Thermal",
+    "Attribute": "Module Max TTP Temperature",
+    "Value": "80 °C",
+    "Raw Extracted Value": "80 °C",
+    "Source File": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Thor T5000",
+    "Spec Type": "Thermal",
+    "Attribute": "Module Max Junction Temperature",
+    "Value": "115 °C",
+    "Raw Extracted Value": "115 °C",
+    "Source File": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Thor T5000",
+    "Spec Type": "Identity",
+    "Attribute": "Device Type",
+    "Value": "System-on-Module",
+    "Raw Extracted Value": "System-on-Module",
+    "Source File": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Thor T5000",
+    "Spec Type": "Performance",
+    "Attribute": "Max AI Performance (TOPS)",
+    "Value": "1,035 TOPS",
+    "Raw Extracted Value": "1,035 TOPS",
+    "Source File": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Thor T5000",
+    "Spec Type": "Performance",
+    "Attribute": "Max FP4 AI Performance (TFLOPS)",
+    "Value": "2,070 TFLOPS",
+    "Raw Extracted Value": "2,070 TFLOPS",
+    "Source File": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Thor T5000",
+    "Spec Type": "Performance",
+    "Attribute": "Max FP32 TFLOPS",
+    "Value": "8.064 TFLOPS",
+    "Raw Extracted Value": "8.064 TFLOPS",
+    "Source File": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Thor T5000",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Platforms",
+    "Value": "NVIDIA Jetson",
+    "Raw Extracted Value": "NVIDIA Jetson",
+    "Source File": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Thor T5000",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Module Families",
+    "Value": "Jetson Thor",
+    "Raw Extracted Value": "Jetson Thor",
+    "Source File": "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Xavier 32GB",
+    "Spec Type": "Source metadata",
+    "Attribute": "Manufacturer",
+    "Value": "NVIDIA (inferred from source filename)",
+    "Raw Extracted Value": "NVIDIA (inferred from source filename)",
+    "Source File": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "Filename convention; verify"
+  },
+  {
+    "Product Name": "Jetson AGX Xavier 32GB",
+    "Spec Type": "Overview",
+    "Attribute": "Overview",
+    "Value": "Volta SoM; up to 32 INT8 TOPS, 512 CUDA + 64 Tensor cores, 8-core Carmel, 32GB LPDDR4x, 10–30W.",
+    "Raw Extracted Value": "Volta SoM; up to 32 INT8 TOPS, 512 CUDA + 64 Tensor cores, 8-core Carmel, 32GB LPDDR4x, 10–30W.",
+    "Source File": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PDF text layer"
+  },
+  {
+    "Product Name": "Jetson AGX Xavier 32GB",
+    "Spec Type": "Power",
+    "Attribute": "Power Envelope",
+    "Value": "10–30 W",
+    "Raw Extracted Value": "10–30 W",
+    "Source File": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Xavier 32GB",
+    "Spec Type": "Memory",
+    "Attribute": "Memory",
+    "Value": "32 GB",
+    "Raw Extracted Value": "32 GB",
+    "Source File": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Xavier 32GB",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Type",
+    "Value": "LPDDR4x",
+    "Raw Extracted Value": "LPDDR4x",
+    "Source File": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Xavier 32GB",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Bandwidth (GB/s)",
+    "Value": "136.5",
+    "Raw Extracted Value": "136.5",
+    "Source File": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Xavier 32GB",
+    "Spec Type": "Compute",
+    "Attribute": "CPU Cores",
+    "Value": "8",
+    "Raw Extracted Value": "8",
+    "Source File": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Xavier 32GB",
+    "Spec Type": "Compute",
+    "Attribute": "Tensor Cores",
+    "Value": "64",
+    "Raw Extracted Value": "64",
+    "Source File": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Xavier 32GB",
+    "Spec Type": "Compute",
+    "Attribute": "NVDLA Engines",
+    "Value": "2",
+    "Raw Extracted Value": "2",
+    "Source File": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Xavier 32GB",
+    "Spec Type": "Compute",
+    "Attribute": "GPU CUDA Cores",
+    "Value": "512",
+    "Raw Extracted Value": "512",
+    "Source File": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Xavier 32GB",
+    "Spec Type": "Compute",
+    "Attribute": "GPU Architecture",
+    "Value": "Volta",
+    "Raw Extracted Value": "Volta",
+    "Source File": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Xavier 32GB",
+    "Spec Type": "Thermal",
+    "Attribute": "Module Max TTP Temperature",
+    "Value": "80 °C",
+    "Raw Extracted Value": "80 °C",
+    "Source File": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Xavier 32GB",
+    "Spec Type": "Identity",
+    "Attribute": "Device Type",
+    "Value": "System-on-Module",
+    "Raw Extracted Value": "System-on-Module",
+    "Source File": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Xavier 32GB",
+    "Spec Type": "Mechanical",
+    "Attribute": "Form Factor",
+    "Value": "699-pin B2B (100x87mm)",
+    "Raw Extracted Value": "699-pin B2B (100x87mm)",
+    "Source File": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Xavier 32GB",
+    "Spec Type": "Performance",
+    "Attribute": "Max AI Performance (TOPS)",
+    "Value": "32 TOPS",
+    "Raw Extracted Value": "32 TOPS",
+    "Source File": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Xavier 32GB",
+    "Spec Type": "Performance",
+    "Attribute": "Max FP32 TFLOPS",
+    "Value": "1.41 TFLOPS",
+    "Raw Extracted Value": "1.41 TFLOPS",
+    "Source File": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Xavier 32GB",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Platforms",
+    "Value": "NVIDIA Jetson",
+    "Raw Extracted Value": "NVIDIA Jetson",
+    "Source File": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson AGX Xavier 32GB",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Module Families",
+    "Value": "Jetson AGX Xavier",
+    "Raw Extracted Value": "Jetson AGX Xavier",
+    "Source File": "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Nano",
+    "Spec Type": "Source metadata",
+    "Attribute": "Manufacturer",
+    "Value": "NVIDIA (inferred from source filename)",
+    "Raw Extracted Value": "NVIDIA (inferred from source filename)",
+    "Source File": "NVIDIA_Jetson_Nano_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "Filename convention; verify"
+  },
+  {
+    "Product Name": "Jetson Nano",
+    "Spec Type": "Overview",
+    "Attribute": "Overview",
+    "Value": "Entry Maxwell SoM; 472 GFLOPS FP16, 128 CUDA cores, 4-core Cortex-A57, 4GB LPDDR4 (25.6 GB/s), 5–10W; for entry edge AI/IoT.",
+    "Raw Extracted Value": "Entry Maxwell SoM; 472 GFLOPS FP16, 128 CUDA cores, 4-core Cortex-A57, 4GB LPDDR4 (25.6 GB/s), 5–10W; for entry edge AI/IoT.",
+    "Source File": "NVIDIA_Jetson_Nano_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PDF text layer"
+  },
+  {
+    "Product Name": "Jetson Nano",
+    "Spec Type": "Power",
+    "Attribute": "Power Envelope",
+    "Value": "5–10 W",
+    "Raw Extracted Value": "5–10 W",
+    "Source File": "NVIDIA_Jetson_Nano_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Nano",
+    "Spec Type": "Memory",
+    "Attribute": "Memory",
+    "Value": "4 GB",
+    "Raw Extracted Value": "4 GB",
+    "Source File": "NVIDIA_Jetson_Nano_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Nano",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Type",
+    "Value": "LPDDR4",
+    "Raw Extracted Value": "LPDDR4",
+    "Source File": "NVIDIA_Jetson_Nano_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Nano",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Bandwidth (GB/s)",
+    "Value": "25.6",
+    "Raw Extracted Value": "25.6",
+    "Source File": "NVIDIA_Jetson_Nano_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Nano",
+    "Spec Type": "Compute",
+    "Attribute": "CPU Cores",
+    "Value": "4",
+    "Raw Extracted Value": "4",
+    "Source File": "NVIDIA_Jetson_Nano_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Nano",
+    "Spec Type": "Compute",
+    "Attribute": "Tensor Cores",
+    "Value": "0",
+    "Raw Extracted Value": "0",
+    "Source File": "NVIDIA_Jetson_Nano_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Nano",
+    "Spec Type": "Compute",
+    "Attribute": "NVDLA Engines",
+    "Value": "0",
+    "Raw Extracted Value": "0",
+    "Source File": "NVIDIA_Jetson_Nano_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Nano",
+    "Spec Type": "Compute",
+    "Attribute": "GPU CUDA Cores",
+    "Value": "128",
+    "Raw Extracted Value": "128",
+    "Source File": "NVIDIA_Jetson_Nano_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Nano",
+    "Spec Type": "Compute",
+    "Attribute": "GPU Architecture",
+    "Value": "Maxwell",
+    "Raw Extracted Value": "Maxwell",
+    "Source File": "NVIDIA_Jetson_Nano_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Nano",
+    "Spec Type": "Identity",
+    "Attribute": "Device Type",
+    "Value": "System-on-Module",
+    "Raw Extracted Value": "System-on-Module",
+    "Source File": "NVIDIA_Jetson_Nano_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Nano",
+    "Spec Type": "Mechanical",
+    "Attribute": "Form Factor",
+    "Value": "260-pin SO-DIMM (69.6x45mm)",
+    "Raw Extracted Value": "260-pin SO-DIMM (69.6x45mm)",
+    "Source File": "NVIDIA_Jetson_Nano_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Nano",
+    "Spec Type": "Performance",
+    "Attribute": "Max FP32 TFLOPS",
+    "Value": "0.236 TFLOPS",
+    "Raw Extracted Value": "0.236 TFLOPS",
+    "Source File": "NVIDIA_Jetson_Nano_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Nano",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Platforms",
+    "Value": "NVIDIA Jetson",
+    "Raw Extracted Value": "NVIDIA Jetson",
+    "Source File": "NVIDIA_Jetson_Nano_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Nano",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Module Families",
+    "Value": "Jetson Nano",
+    "Raw Extracted Value": "Jetson Nano",
+    "Source File": "NVIDIA_Jetson_Nano_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano 8GB",
+    "Spec Type": "Source metadata",
+    "Attribute": "Manufacturer",
+    "Value": "NVIDIA (inferred from source filename)",
+    "Raw Extracted Value": "NVIDIA (inferred from source filename)",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "Filename convention; verify"
+  },
+  {
+    "Product Name": "Jetson Orin Nano 8GB",
+    "Spec Type": "Overview",
+    "Attribute": "Overview",
+    "Value": "Entry Ampere SoM; up to 67 INT8 TOPS (Super mode), 1024 CUDA + 32 Tensor cores, 6-core Cortex-A78AE, 8GB LPDDR5 (102 GB/s), 7–25W.",
+    "Raw Extracted Value": "Entry Ampere SoM; up to 67 INT8 TOPS (Super mode), 1024 CUDA + 32 Tensor cores, 6-core Cortex-A78AE, 8GB LPDDR5 (102 GB/s), 7–25W.",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PDF text layer"
+  },
+  {
+    "Product Name": "Jetson Orin Nano 8GB",
+    "Spec Type": "Power",
+    "Attribute": "Power Envelope",
+    "Value": "7–15 W",
+    "Raw Extracted Value": "7–15 W",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano 8GB",
+    "Spec Type": "Power",
+    "Attribute": "Power Envelope, Super mode",
+    "Value": "7–25 W",
+    "Raw Extracted Value": "7–25 W",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano 8GB",
+    "Spec Type": "Memory",
+    "Attribute": "Memory",
+    "Value": "8 GB",
+    "Raw Extracted Value": "8 GB",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano 8GB",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Type",
+    "Value": "LPDDR5",
+    "Raw Extracted Value": "LPDDR5",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano 8GB",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Bandwidth (GB/s)",
+    "Value": "68",
+    "Raw Extracted Value": "68",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano 8GB",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Bandwidth, Super mode (GB/s)",
+    "Value": "102",
+    "Raw Extracted Value": "102",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano 8GB",
+    "Spec Type": "Compute",
+    "Attribute": "CPU Cores",
+    "Value": "6",
+    "Raw Extracted Value": "6",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano 8GB",
+    "Spec Type": "Compute",
+    "Attribute": "Tensor Cores",
+    "Value": "32",
+    "Raw Extracted Value": "32",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano 8GB",
+    "Spec Type": "Compute",
+    "Attribute": "NVDLA Engines",
+    "Value": "0",
+    "Raw Extracted Value": "0",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano 8GB",
+    "Spec Type": "Compute",
+    "Attribute": "GPU CUDA Cores",
+    "Value": "1,024",
+    "Raw Extracted Value": "1,024",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano 8GB",
+    "Spec Type": "Compute",
+    "Attribute": "GPU Architecture",
+    "Value": "Ampere",
+    "Raw Extracted Value": "Ampere",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano 8GB",
+    "Spec Type": "Thermal",
+    "Attribute": "Module Max Junction Temperature",
+    "Value": "105 °C",
+    "Raw Extracted Value": "105 °C",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano 8GB",
+    "Spec Type": "Identity",
+    "Attribute": "Device Type",
+    "Value": "System-on-Module",
+    "Raw Extracted Value": "System-on-Module",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano 8GB",
+    "Spec Type": "Mechanical",
+    "Attribute": "Form Factor",
+    "Value": "260-pin SO-DIMM (69.6x45mm)",
+    "Raw Extracted Value": "260-pin SO-DIMM (69.6x45mm)",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano 8GB",
+    "Spec Type": "Performance",
+    "Attribute": "Max AI Performance (TOPS)",
+    "Value": "40 TOPS",
+    "Raw Extracted Value": "40 TOPS",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano 8GB",
+    "Spec Type": "Performance",
+    "Attribute": "Max AI Performance, Super mode (TOPS)",
+    "Value": "67 TOPS",
+    "Raw Extracted Value": "67 TOPS",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano 8GB",
+    "Spec Type": "Performance",
+    "Attribute": "Max FP32 TFLOPS, Super mode",
+    "Value": "2.1 TFLOPS",
+    "Raw Extracted Value": "2.1 TFLOPS",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano 8GB",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Platforms",
+    "Value": "NVIDIA Jetson",
+    "Raw Extracted Value": "NVIDIA Jetson",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano 8GB",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Module Families",
+    "Value": "Jetson Orin Nano",
+    "Raw Extracted Value": "Jetson Orin Nano",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano Super Developer Kit",
+    "Spec Type": "Source metadata",
+    "Attribute": "Manufacturer",
+    "Value": "NVIDIA (inferred from source filename)",
+    "Raw Extracted Value": "NVIDIA (inferred from source filename)",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "Filename convention; verify"
+  },
+  {
+    "Product Name": "Jetson Orin Nano Super Developer Kit",
+    "Spec Type": "Overview",
+    "Attribute": "Overview",
+    "Value": "Compact dev kit (67 TOPS Super mode), $249; reference carrier compatible with all Orin NX/Orin Nano modules.",
+    "Raw Extracted Value": "Compact dev kit (67 TOPS Super mode), $249; reference carrier compatible with all Orin NX/Orin Nano modules.",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PDF text layer"
+  },
+  {
+    "Product Name": "Jetson Orin Nano Super Developer Kit",
+    "Spec Type": "I/O",
+    "Attribute": "Max Ethernet Speed",
+    "Value": "1GbE",
+    "Raw Extracted Value": "1GbE",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano Super Developer Kit",
+    "Spec Type": "Power",
+    "Attribute": "Power Envelope",
+    "Value": "7–15 W",
+    "Raw Extracted Value": "7–15 W",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano Super Developer Kit",
+    "Spec Type": "Power",
+    "Attribute": "Power Envelope, Super mode",
+    "Value": "7–25 W",
+    "Raw Extracted Value": "7–25 W",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano Super Developer Kit",
+    "Spec Type": "Memory",
+    "Attribute": "Memory",
+    "Value": "8 GB",
+    "Raw Extracted Value": "8 GB",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano Super Developer Kit",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Type",
+    "Value": "LPDDR5",
+    "Raw Extracted Value": "LPDDR5",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano Super Developer Kit",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Bandwidth (GB/s)",
+    "Value": "68",
+    "Raw Extracted Value": "68",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano Super Developer Kit",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Bandwidth, Super mode (GB/s)",
+    "Value": "102",
+    "Raw Extracted Value": "102",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano Super Developer Kit",
+    "Spec Type": "Compute",
+    "Attribute": "CPU Cores",
+    "Value": "6",
+    "Raw Extracted Value": "6",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano Super Developer Kit",
+    "Spec Type": "Compute",
+    "Attribute": "Tensor Cores",
+    "Value": "32",
+    "Raw Extracted Value": "32",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano Super Developer Kit",
+    "Spec Type": "Compute",
+    "Attribute": "NVDLA Engines",
+    "Value": "0",
+    "Raw Extracted Value": "0",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano Super Developer Kit",
+    "Spec Type": "Compute",
+    "Attribute": "GPU CUDA Cores",
+    "Value": "1,024",
+    "Raw Extracted Value": "1,024",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano Super Developer Kit",
+    "Spec Type": "Compute",
+    "Attribute": "GPU Architecture",
+    "Value": "Ampere",
+    "Raw Extracted Value": "Ampere",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano Super Developer Kit",
+    "Spec Type": "Thermal",
+    "Attribute": "Max Operating Temp (device)",
+    "Value": "35 °C",
+    "Raw Extracted Value": "35 °C",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano Super Developer Kit",
+    "Spec Type": "Thermal",
+    "Attribute": "Min Operating Temp (device)",
+    "Value": "0 °C",
+    "Raw Extracted Value": "0 °C",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano Super Developer Kit",
+    "Spec Type": "Identity",
+    "Attribute": "Device Type",
+    "Value": "Developer Kit",
+    "Raw Extracted Value": "Developer Kit",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano Super Developer Kit",
+    "Spec Type": "Mechanical",
+    "Attribute": "Form Factor",
+    "Value": "260-pin SO-DIMM (69.6x45mm)",
+    "Raw Extracted Value": "260-pin SO-DIMM (69.6x45mm)",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano Super Developer Kit",
+    "Spec Type": "Performance",
+    "Attribute": "Max AI Performance (TOPS)",
+    "Value": "40 TOPS",
+    "Raw Extracted Value": "40 TOPS",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano Super Developer Kit",
+    "Spec Type": "Performance",
+    "Attribute": "Max AI Performance, Super mode (TOPS)",
+    "Value": "67 TOPS",
+    "Raw Extracted Value": "67 TOPS",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano Super Developer Kit",
+    "Spec Type": "Performance",
+    "Attribute": "Max FP32 TFLOPS, Super mode",
+    "Value": "2.1 TFLOPS",
+    "Raw Extracted Value": "2.1 TFLOPS",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano Super Developer Kit",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Platforms",
+    "Value": "NVIDIA Jetson",
+    "Raw Extracted Value": "NVIDIA Jetson",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin Nano Super Developer Kit",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Module Families",
+    "Value": "Jetson Orin Nano",
+    "Raw Extracted Value": "Jetson Orin Nano",
+    "Source File": "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin NX 16GB",
+    "Spec Type": "Source metadata",
+    "Attribute": "Manufacturer",
+    "Value": "NVIDIA (inferred from source filename)",
+    "Raw Extracted Value": "NVIDIA (inferred from source filename)",
+    "Source File": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "Filename convention; verify"
+  },
+  {
+    "Product Name": "Jetson Orin NX 16GB",
+    "Spec Type": "Overview",
+    "Attribute": "Overview",
+    "Value": "Compact Ampere SoM; up to 157 INT8 TOPS (Super mode), 1024 CUDA + 32 Tensor cores, 8-core Cortex-A78AE, 16GB LPDDR5, 10–40W.",
+    "Raw Extracted Value": "Compact Ampere SoM; up to 157 INT8 TOPS (Super mode), 1024 CUDA + 32 Tensor cores, 8-core Cortex-A78AE, 16GB LPDDR5, 10–40W.",
+    "Source File": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PDF text layer"
+  },
+  {
+    "Product Name": "Jetson Orin NX 16GB",
+    "Spec Type": "Power",
+    "Attribute": "Power Envelope",
+    "Value": "10–25 W",
+    "Raw Extracted Value": "10–25 W",
+    "Source File": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin NX 16GB",
+    "Spec Type": "Power",
+    "Attribute": "Power Envelope, Super mode",
+    "Value": "10–40 W",
+    "Raw Extracted Value": "10–40 W",
+    "Source File": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin NX 16GB",
+    "Spec Type": "Memory",
+    "Attribute": "Memory",
+    "Value": "16 GB",
+    "Raw Extracted Value": "16 GB",
+    "Source File": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin NX 16GB",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Type",
+    "Value": "LPDDR5",
+    "Raw Extracted Value": "LPDDR5",
+    "Source File": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin NX 16GB",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Bandwidth (GB/s)",
+    "Value": "102",
+    "Raw Extracted Value": "102",
+    "Source File": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin NX 16GB",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Bandwidth, Super mode (GB/s)",
+    "Value": "102",
+    "Raw Extracted Value": "102",
+    "Source File": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin NX 16GB",
+    "Spec Type": "Compute",
+    "Attribute": "CPU Cores",
+    "Value": "8",
+    "Raw Extracted Value": "8",
+    "Source File": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin NX 16GB",
+    "Spec Type": "Compute",
+    "Attribute": "Tensor Cores",
+    "Value": "32",
+    "Raw Extracted Value": "32",
+    "Source File": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin NX 16GB",
+    "Spec Type": "Compute",
+    "Attribute": "NVDLA Engines",
+    "Value": "2",
+    "Raw Extracted Value": "2",
+    "Source File": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin NX 16GB",
+    "Spec Type": "Compute",
+    "Attribute": "GPU CUDA Cores",
+    "Value": "1,024",
+    "Raw Extracted Value": "1,024",
+    "Source File": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin NX 16GB",
+    "Spec Type": "Compute",
+    "Attribute": "GPU Architecture",
+    "Value": "Ampere",
+    "Raw Extracted Value": "Ampere",
+    "Source File": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin NX 16GB",
+    "Spec Type": "Thermal",
+    "Attribute": "Module Max Junction Temperature",
+    "Value": "105 °C",
+    "Raw Extracted Value": "105 °C",
+    "Source File": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin NX 16GB",
+    "Spec Type": "Identity",
+    "Attribute": "Device Type",
+    "Value": "System-on-Module",
+    "Raw Extracted Value": "System-on-Module",
+    "Source File": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin NX 16GB",
+    "Spec Type": "Mechanical",
+    "Attribute": "Form Factor",
+    "Value": "260-pin SO-DIMM (69.6x45mm)",
+    "Raw Extracted Value": "260-pin SO-DIMM (69.6x45mm)",
+    "Source File": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin NX 16GB",
+    "Spec Type": "Performance",
+    "Attribute": "Max AI Performance (TOPS)",
+    "Value": "100 TOPS",
+    "Raw Extracted Value": "100 TOPS",
+    "Source File": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin NX 16GB",
+    "Spec Type": "Performance",
+    "Attribute": "Max FP32 TFLOPS",
+    "Value": "1.88 TFLOPS",
+    "Raw Extracted Value": "1.88 TFLOPS",
+    "Source File": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin NX 16GB",
+    "Spec Type": "Performance",
+    "Attribute": "Max AI Performance, Super mode (TOPS)",
+    "Value": "157 TOPS",
+    "Raw Extracted Value": "157 TOPS",
+    "Source File": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin NX 16GB",
+    "Spec Type": "Performance",
+    "Attribute": "Max FP32 TFLOPS, Super mode",
+    "Value": "2.4 TFLOPS",
+    "Raw Extracted Value": "2.4 TFLOPS",
+    "Source File": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin NX 16GB",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Platforms",
+    "Value": "NVIDIA Jetson",
+    "Raw Extracted Value": "NVIDIA Jetson",
+    "Source File": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Orin NX 16GB",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Module Families",
+    "Value": "Jetson Orin NX",
+    "Raw Extracted Value": "Jetson Orin NX",
+    "Source File": "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson T4000",
+    "Spec Type": "Source metadata",
+    "Attribute": "Manufacturer",
+    "Value": "NVIDIA (inferred from source filename)",
+    "Raw Extracted Value": "NVIDIA (inferred from source filename)",
+    "Source File": "NVIDIA_Jetson_T4000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "Filename convention; verify"
+  },
+  {
+    "Product Name": "Jetson T4000",
+    "Spec Type": "Overview",
+    "Attribute": "Overview",
+    "Value": "Mid-tier Blackwell Thor SoM; up to 1200 FP4 TFLOPS, 64GB memory, 40–70W — over 4x AGX Orin AI compute with high energy efficiency.",
+    "Raw Extracted Value": "Mid-tier Blackwell Thor SoM; up to 1200 FP4 TFLOPS, 64GB memory, 40–70W — over 4x AGX Orin AI compute with high energy efficiency.",
+    "Source File": "NVIDIA_Jetson_T4000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PDF text layer"
+  },
+  {
+    "Product Name": "Jetson T4000",
+    "Spec Type": "Power",
+    "Attribute": "Power Envelope",
+    "Value": "40–70 W",
+    "Raw Extracted Value": "40–70 W",
+    "Source File": "NVIDIA_Jetson_T4000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson T4000",
+    "Spec Type": "Memory",
+    "Attribute": "Memory",
+    "Value": "64 GB",
+    "Raw Extracted Value": "64 GB",
+    "Source File": "NVIDIA_Jetson_T4000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson T4000",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Type",
+    "Value": "LPDDR5X",
+    "Raw Extracted Value": "LPDDR5X",
+    "Source File": "NVIDIA_Jetson_T4000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson T4000",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Bandwidth (GB/s)",
+    "Value": "273",
+    "Raw Extracted Value": "273",
+    "Source File": "NVIDIA_Jetson_T4000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson T4000",
+    "Spec Type": "Compute",
+    "Attribute": "CPU Cores",
+    "Value": "12",
+    "Raw Extracted Value": "12",
+    "Source File": "NVIDIA_Jetson_T4000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson T4000",
+    "Spec Type": "Compute",
+    "Attribute": "GPU CUDA Cores",
+    "Value": "1,536",
+    "Raw Extracted Value": "1,536",
+    "Source File": "NVIDIA_Jetson_T4000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson T4000",
+    "Spec Type": "Compute",
+    "Attribute": "GPU Architecture",
+    "Value": "Blackwell",
+    "Raw Extracted Value": "Blackwell",
+    "Source File": "NVIDIA_Jetson_T4000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson T4000",
+    "Spec Type": "Thermal",
+    "Attribute": "Module Max TTP Temperature",
+    "Value": "75 °C",
+    "Raw Extracted Value": "75 °C",
+    "Source File": "NVIDIA_Jetson_T4000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson T4000",
+    "Spec Type": "Thermal",
+    "Attribute": "Module Max Junction Temperature",
+    "Value": "115 °C",
+    "Raw Extracted Value": "115 °C",
+    "Source File": "NVIDIA_Jetson_T4000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson T4000",
+    "Spec Type": "Identity",
+    "Attribute": "Device Type",
+    "Value": "System-on-Module",
+    "Raw Extracted Value": "System-on-Module",
+    "Source File": "NVIDIA_Jetson_T4000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson T4000",
+    "Spec Type": "Performance",
+    "Attribute": "Max AI Performance (TOPS)",
+    "Value": "600 TOPS",
+    "Raw Extracted Value": "600 TOPS",
+    "Source File": "NVIDIA_Jetson_T4000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson T4000",
+    "Spec Type": "Performance",
+    "Attribute": "Max FP4 AI Performance (TFLOPS)",
+    "Value": "1,200 TFLOPS",
+    "Raw Extracted Value": "1,200 TFLOPS",
+    "Source File": "NVIDIA_Jetson_T4000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson T4000",
+    "Spec Type": "Performance",
+    "Attribute": "Max FP32 TFLOPS",
+    "Value": "4.7 TFLOPS",
+    "Raw Extracted Value": "4.7 TFLOPS",
+    "Source File": "NVIDIA_Jetson_T4000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson T4000",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Platforms",
+    "Value": "NVIDIA Jetson",
+    "Raw Extracted Value": "NVIDIA Jetson",
+    "Source File": "NVIDIA_Jetson_T4000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson T4000",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Module Families",
+    "Value": "Jetson Thor",
+    "Raw Extracted Value": "Jetson Thor",
+    "Source File": "NVIDIA_Jetson_T4000_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson TX2",
+    "Spec Type": "Source metadata",
+    "Attribute": "Manufacturer",
+    "Value": "NVIDIA (inferred from source filename)",
+    "Raw Extracted Value": "NVIDIA (inferred from source filename)",
+    "Source File": "NVIDIA_Jetson_TX2_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "Filename convention; verify"
+  },
+  {
+    "Product Name": "Jetson TX2",
+    "Spec Type": "Overview",
+    "Attribute": "Overview",
+    "Value": "Pascal SoM; 1.33 TFLOPS FP16, 256 CUDA cores, dual-Denver + 4-core Cortex-A57, 8GB LPDDR4, 7.5–15W.",
+    "Raw Extracted Value": "Pascal SoM; 1.33 TFLOPS FP16, 256 CUDA cores, dual-Denver + 4-core Cortex-A57, 8GB LPDDR4, 7.5–15W.",
+    "Source File": "NVIDIA_Jetson_TX2_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PDF text layer"
+  },
+  {
+    "Product Name": "Jetson TX2",
+    "Spec Type": "Power",
+    "Attribute": "Power Envelope",
+    "Value": "7.5–15 W",
+    "Raw Extracted Value": "7.5–15 W",
+    "Source File": "NVIDIA_Jetson_TX2_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson TX2",
+    "Spec Type": "Memory",
+    "Attribute": "Memory",
+    "Value": "8 GB",
+    "Raw Extracted Value": "8 GB",
+    "Source File": "NVIDIA_Jetson_TX2_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson TX2",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Type",
+    "Value": "LPDDR4",
+    "Raw Extracted Value": "LPDDR4",
+    "Source File": "NVIDIA_Jetson_TX2_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson TX2",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Bandwidth (GB/s)",
+    "Value": "59.7",
+    "Raw Extracted Value": "59.7",
+    "Source File": "NVIDIA_Jetson_TX2_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson TX2",
+    "Spec Type": "Compute",
+    "Attribute": "CPU Cores",
+    "Value": "6",
+    "Raw Extracted Value": "6",
+    "Source File": "NVIDIA_Jetson_TX2_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson TX2",
+    "Spec Type": "Compute",
+    "Attribute": "Tensor Cores",
+    "Value": "0",
+    "Raw Extracted Value": "0",
+    "Source File": "NVIDIA_Jetson_TX2_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson TX2",
+    "Spec Type": "Compute",
+    "Attribute": "NVDLA Engines",
+    "Value": "0",
+    "Raw Extracted Value": "0",
+    "Source File": "NVIDIA_Jetson_TX2_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson TX2",
+    "Spec Type": "Compute",
+    "Attribute": "GPU CUDA Cores",
+    "Value": "256",
+    "Raw Extracted Value": "256",
+    "Source File": "NVIDIA_Jetson_TX2_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson TX2",
+    "Spec Type": "Compute",
+    "Attribute": "GPU Architecture",
+    "Value": "Pascal",
+    "Raw Extracted Value": "Pascal",
+    "Source File": "NVIDIA_Jetson_TX2_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson TX2",
+    "Spec Type": "Thermal",
+    "Attribute": "Module Max TTP Temperature",
+    "Value": "80 °C",
+    "Raw Extracted Value": "80 °C",
+    "Source File": "NVIDIA_Jetson_TX2_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson TX2",
+    "Spec Type": "Identity",
+    "Attribute": "Device Type",
+    "Value": "System-on-Module",
+    "Raw Extracted Value": "System-on-Module",
+    "Source File": "NVIDIA_Jetson_TX2_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson TX2",
+    "Spec Type": "Identity",
+    "Attribute": "Lifecycle Status",
+    "Value": "EOL",
+    "Raw Extracted Value": "EOL",
+    "Source File": "NVIDIA_Jetson_TX2_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson TX2",
+    "Spec Type": "Mechanical",
+    "Attribute": "Form Factor",
+    "Value": "400-pin B2B (50x87mm)",
+    "Raw Extracted Value": "400-pin B2B (50x87mm)",
+    "Source File": "NVIDIA_Jetson_TX2_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson TX2",
+    "Spec Type": "Performance",
+    "Attribute": "Max FP32 TFLOPS",
+    "Value": "0.666 TFLOPS",
+    "Raw Extracted Value": "0.666 TFLOPS",
+    "Source File": "NVIDIA_Jetson_TX2_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson TX2",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Platforms",
+    "Value": "NVIDIA Jetson",
+    "Raw Extracted Value": "NVIDIA Jetson",
+    "Source File": "NVIDIA_Jetson_TX2_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson TX2",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Module Families",
+    "Value": "Jetson TX2",
+    "Raw Extracted Value": "Jetson TX2",
+    "Source File": "NVIDIA_Jetson_TX2_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Xavier NX 16GB",
+    "Spec Type": "Source metadata",
+    "Attribute": "Manufacturer",
+    "Value": "NVIDIA (inferred from source filename)",
+    "Raw Extracted Value": "NVIDIA (inferred from source filename)",
+    "Source File": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "Filename convention; verify"
+  },
+  {
+    "Product Name": "Jetson Xavier NX 16GB",
+    "Spec Type": "Overview",
+    "Attribute": "Overview",
+    "Value": "Compact Volta SoM; up to 21 INT8 TOPS, 384 CUDA + 48 Tensor cores, 6-core Carmel, 16GB LPDDR4x, 10–20W.",
+    "Raw Extracted Value": "Compact Volta SoM; up to 21 INT8 TOPS, 384 CUDA + 48 Tensor cores, 6-core Carmel, 16GB LPDDR4x, 10–20W.",
+    "Source File": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PDF text layer"
+  },
+  {
+    "Product Name": "Jetson Xavier NX 16GB",
+    "Spec Type": "Power",
+    "Attribute": "Power Envelope",
+    "Value": "10–20 W",
+    "Raw Extracted Value": "10–20 W",
+    "Source File": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Xavier NX 16GB",
+    "Spec Type": "Memory",
+    "Attribute": "Memory",
+    "Value": "16 GB",
+    "Raw Extracted Value": "16 GB",
+    "Source File": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Xavier NX 16GB",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Type",
+    "Value": "LPDDR4x",
+    "Raw Extracted Value": "LPDDR4x",
+    "Source File": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Xavier NX 16GB",
+    "Spec Type": "Memory",
+    "Attribute": "Memory Bandwidth (GB/s)",
+    "Value": "59.7",
+    "Raw Extracted Value": "59.7",
+    "Source File": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Xavier NX 16GB",
+    "Spec Type": "Compute",
+    "Attribute": "CPU Cores",
+    "Value": "6",
+    "Raw Extracted Value": "6",
+    "Source File": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Xavier NX 16GB",
+    "Spec Type": "Compute",
+    "Attribute": "Tensor Cores",
+    "Value": "48",
+    "Raw Extracted Value": "48",
+    "Source File": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Xavier NX 16GB",
+    "Spec Type": "Compute",
+    "Attribute": "NVDLA Engines",
+    "Value": "2",
+    "Raw Extracted Value": "2",
+    "Source File": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Xavier NX 16GB",
+    "Spec Type": "Compute",
+    "Attribute": "GPU CUDA Cores",
+    "Value": "384",
+    "Raw Extracted Value": "384",
+    "Source File": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Xavier NX 16GB",
+    "Spec Type": "Compute",
+    "Attribute": "GPU Architecture",
+    "Value": "Volta",
+    "Raw Extracted Value": "Volta",
+    "Source File": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Xavier NX 16GB",
+    "Spec Type": "Thermal",
+    "Attribute": "Module Max Junction Temperature",
+    "Value": "90 °C",
+    "Raw Extracted Value": "90 °C",
+    "Source File": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Xavier NX 16GB",
+    "Spec Type": "Identity",
+    "Attribute": "Device Type",
+    "Value": "System-on-Module",
+    "Raw Extracted Value": "System-on-Module",
+    "Source File": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Xavier NX 16GB",
+    "Spec Type": "Mechanical",
+    "Attribute": "Form Factor",
+    "Value": "260-pin SO-DIMM (69.6x45mm)",
+    "Raw Extracted Value": "260-pin SO-DIMM (69.6x45mm)",
+    "Source File": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Xavier NX 16GB",
+    "Spec Type": "Performance",
+    "Attribute": "Max AI Performance (TOPS)",
+    "Value": "21 TOPS",
+    "Raw Extracted Value": "21 TOPS",
+    "Source File": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Xavier NX 16GB",
+    "Spec Type": "Performance",
+    "Attribute": "Max FP32 TFLOPS",
+    "Value": "0.845 TFLOPS",
+    "Raw Extracted Value": "0.845 TFLOPS",
+    "Source File": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Xavier NX 16GB",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Platforms",
+    "Value": "NVIDIA Jetson",
+    "Raw Extracted Value": "NVIDIA Jetson",
+    "Source File": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "Jetson Xavier NX 16GB",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Module Families",
+    "Value": "Jetson Xavier NX",
+    "Raw Extracted Value": "Jetson Xavier NX",
+    "Source File": "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Overview",
+    "Attribute": "Overview",
+    "Value": "Seeed fanless rugged industrial edge AI computer on Jetson (Xavier NX); 2x RJ45 (PoE opt), RS232/422/485+CAN, IP40, shock 50G, -20~60C, 128GB NVMe, JetPack.",
+    "Raw Extracted Value": "Seeed fanless rugged industrial edge AI computer on Jetson (Xavier NX); 2x RJ45 (PoE opt), RS232/422/485+CAN, IP40, shock 50G, -20~60C, 128GB NVMe, JetPack.",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PDF text layer"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "I/O",
+    "Attribute": "PoE",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "I/O",
+    "Attribute": "HDMI",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "I/O",
+    "Attribute": "mPCIe",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "I/O",
+    "Attribute": "CAN Bus",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "I/O",
+    "Attribute": "M.2 Slot",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "I/O",
+    "Attribute": "M.2 Slots (Key / Size)",
+    "Value": "B-key, M-key",
+    "Raw Extracted Value": "B-key, M-key",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "I/O",
+    "Attribute": "SIM Slot",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "I/O",
+    "Attribute": "USB Ports",
+    "Value": "5",
+    "Raw Extracted Value": "5",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "I/O",
+    "Attribute": "Digital IO",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "I/O",
+    "Attribute": "Serial COM",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "I/O",
+    "Attribute": "MIPI Camera Inputs",
+    "Value": "2",
+    "Raw Extracted Value": "2",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "I/O",
+    "Attribute": "PCIe Max Generation",
+    "Value": "4",
+    "Raw Extracted Value": "4",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "I/O",
+    "Attribute": "M.2 Slot Count",
+    "Value": "2",
+    "Raw Extracted Value": "2",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "I/O",
+    "Attribute": "CAN Port Count",
+    "Value": "1",
+    "Raw Extracted Value": "1",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "I/O",
+    "Attribute": "Ethernet Ports",
+    "Value": "2",
+    "Raw Extracted Value": "2",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "I/O",
+    "Attribute": "PoE Port Count",
+    "Value": "1",
+    "Raw Extracted Value": "1",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "I/O",
+    "Attribute": "Mini-PCIe Slot Count",
+    "Value": "1",
+    "Raw Extracted Value": "1",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "I/O",
+    "Attribute": "Digital I/O Channels (Total)",
+    "Value": "8",
+    "Raw Extracted Value": "8",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "I/O",
+    "Attribute": "Serial Port Count",
+    "Value": "1",
+    "Raw Extracted Value": "1",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "I/O",
+    "Attribute": "Max Ethernet Speed",
+    "Value": "1GbE",
+    "Raw Extracted Value": "1GbE",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "I/O",
+    "Attribute": "Digital Input Channels",
+    "Value": "4",
+    "Raw Extracted Value": "4",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "I/O",
+    "Attribute": "Digital Output Channels",
+    "Value": "4",
+    "Raw Extracted Value": "4",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Power",
+    "Attribute": "PoE Standard",
+    "Value": "802.3af",
+    "Raw Extracted Value": "802.3af",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Power",
+    "Attribute": "Power Input",
+    "Value": "12–24 V",
+    "Raw Extracted Value": "12–24 V",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Memory",
+    "Attribute": "Memory",
+    "Value": "16 GB",
+    "Raw Extracted Value": "16 GB",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Storage",
+    "Attribute": "Onboard Storage",
+    "Value": "128 GB",
+    "Raw Extracted Value": "128 GB",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Thermal",
+    "Attribute": "Cooling",
+    "Value": "Fanless",
+    "Raw Extracted Value": "Fanless",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Thermal",
+    "Attribute": "Max Operating Temp (device)",
+    "Value": "60 °C",
+    "Raw Extracted Value": "60 °C",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Thermal",
+    "Attribute": "Min Operating Temp (device)",
+    "Value": "-20 °C",
+    "Raw Extracted Value": "-20 °C",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Thermal",
+    "Attribute": "Operating Temp Condition",
+    "Value": "Requires airflow",
+    "Raw Extracted Value": "Requires airflow",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Identity",
+    "Attribute": "Manufacturer",
+    "Value": "Seeed Studio",
+    "Raw Extracted Value": "Seeed Studio",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Identity",
+    "Attribute": "Product Line",
+    "Value": "Seeed reComputer Industrial",
+    "Raw Extracted Value": "Seeed reComputer Industrial",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Identity",
+    "Attribute": "Lifecycle Status",
+    "Value": "EOL",
+    "Raw Extracted Value": "EOL",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Software",
+    "Attribute": "SDK Support",
+    "Value": "JetPack 5.1.3",
+    "Raw Extracted Value": "JetPack 5.1.3",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Ecosystem",
+    "Attribute": "Marketplace Listings",
+    "Value": "NVIDIA Jetson Marketplace",
+    "Raw Extracted Value": "NVIDIA Jetson Marketplace",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Ecosystem",
+    "Attribute": "Partner Programs",
+    "Value": "NVIDIA Jetson Partner Network",
+    "Raw Extracted Value": "NVIDIA Jetson Partner Network",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Compliance",
+    "Attribute": "Certifications",
+    "Value": "CE, FCC, KC, REACH, RoHS, UKCA",
+    "Raw Extracted Value": "CE, FCC, KC, REACH, RoHS, UKCA",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Mechanical",
+    "Attribute": "Weight",
+    "Value": "1,570 g",
+    "Raw Extracted Value": "1,570 g",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Mechanical",
+    "Attribute": "IP Rating",
+    "Value": "IP40",
+    "Raw Extracted Value": "IP40",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Mechanical",
+    "Attribute": "Shock Rating",
+    "Value": "50G peak acceleration (11 msec)",
+    "Raw Extracted Value": "50G peak acceleration (11 msec)",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Mechanical",
+    "Attribute": "Dimensions",
+    "Value": "155 × 159 × 57 mm",
+    "Raw Extracted Value": "155 × 159 × 57 mm",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Mechanical",
+    "Attribute": "Mounting Type",
+    "Value": "Desktop, DIN rail, Wall mount, VESA",
+    "Raw Extracted Value": "Desktop, DIN rail, Wall mount, VESA",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Mechanical",
+    "Attribute": "Vibration Rating",
+    "Value": "3 Grms @ 5 ~ 500 Hz, random, 1 hr/axis",
+    "Raw Extracted Value": "3 Grms @ 5 ~ 500 Hz, random, 1 hr/axis",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Performance",
+    "Attribute": "Max AI Performance (TOPS)",
+    "Value": "21 TOPS",
+    "Raw Extracted Value": "21 TOPS",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Performance",
+    "Attribute": "Max FP32 TFLOPS",
+    "Value": "0.845 TFLOPS",
+    "Raw Extracted Value": "0.845 TFLOPS",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Connectivity",
+    "Attribute": "WiFi/Bluetooth",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Connectivity",
+    "Attribute": "Cellular",
+    "Value": "5G",
+    "Raw Extracted Value": "5G",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Modules",
+    "Value": "Jetson Xavier NX 16GB",
+    "Raw Extracted Value": "Jetson Xavier NX 16GB",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Platforms",
+    "Value": "NVIDIA Jetson",
+    "Raw Extracted Value": "NVIDIA Jetson",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Module Families",
+    "Value": "Jetson Xavier NX",
+    "Raw Extracted Value": "Jetson Xavier NX",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "reComputer Industrial J2012",
+    "Spec Type": "Environmental",
+    "Attribute": "Humidity Rating",
+    "Value": "95% @ 40 °C (non-condensing)",
+    "Raw Extracted Value": "95% @ 40 °C (non-condensing)",
+    "Source File": "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "Overview",
+    "Attribute": "Overview",
+    "Value": "Vecow EAC-2100 fanless edge AI system on Jetson Xavier NX (21 TOPS); 4 GMSL2 Fakra-Z, 4 GigE LAN w/ 2 PoE+, CAN, 9-50V.",
+    "Raw Extracted Value": "Vecow EAC-2100 fanless edge AI system on Jetson Xavier NX (21 TOPS); 4 GMSL2 Fakra-Z, 4 GigE LAN w/ 2 PoE+, CAN, 9-50V.",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PDF text layer"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "I/O",
+    "Attribute": "PoE",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "I/O",
+    "Attribute": "HDMI",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "I/O",
+    "Attribute": "CAN Bus",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "I/O",
+    "Attribute": "M.2 Slot",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "I/O",
+    "Attribute": "M.2 Slots (Key / Size)",
+    "Value": "B-key 3052, E-key 2230, M-key 2280",
+    "Raw Extracted Value": "B-key 3052, E-key 2230, M-key 2280",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "I/O",
+    "Attribute": "SIM Slot",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "I/O",
+    "Attribute": "USB Ports",
+    "Value": "6",
+    "Raw Extracted Value": "6",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "I/O",
+    "Attribute": "SD/TF Card",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "I/O",
+    "Attribute": "Serial COM",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "I/O",
+    "Attribute": "DisplayPort",
+    "Value": "Yes",
+    "Raw Extracted Value": "Yes",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "I/O",
+    "Attribute": "M.2 Slot Count",
+    "Value": "3",
+    "Raw Extracted Value": "3",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "I/O",
+    "Attribute": "CAN Port Count",
+    "Value": "1",
+    "Raw Extracted Value": "1",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "I/O",
+    "Attribute": "Ethernet Ports",
+    "Value": "4",
+    "Raw Extracted Value": "4",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "I/O",
+    "Attribute": "PoE Port Count",
+    "Value": "2",
+    "Raw Extracted Value": "2",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "I/O",
+    "Attribute": "Serial Port Count",
+    "Value": "2",
+    "Raw Extracted Value": "2",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "I/O",
+    "Attribute": "GMSL Camera Inputs",
+    "Value": "4",
+    "Raw Extracted Value": "4",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "I/O",
+    "Attribute": "Max Ethernet Speed",
+    "Value": "1GbE",
+    "Raw Extracted Value": "1GbE",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "Power",
+    "Attribute": "PoE Standard",
+    "Value": "802.3at",
+    "Raw Extracted Value": "802.3at",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "Power",
+    "Attribute": "Power Input",
+    "Value": "9–50 V",
+    "Raw Extracted Value": "9–50 V",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "Memory",
+    "Attribute": "Memory",
+    "Value": "8 GB",
+    "Raw Extracted Value": "8 GB",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "Storage",
+    "Attribute": "Onboard Storage",
+    "Value": "16 GB",
+    "Raw Extracted Value": "16 GB",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "Thermal",
+    "Attribute": "Cooling",
+    "Value": "Fanless",
+    "Raw Extracted Value": "Fanless",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "Thermal",
+    "Attribute": "Max Operating Temp (device)",
+    "Value": "65 °C",
+    "Raw Extracted Value": "65 °C",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "Thermal",
+    "Attribute": "Min Operating Temp (device)",
+    "Value": "-20 °C",
+    "Raw Extracted Value": "-20 °C",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "Thermal",
+    "Attribute": "Operating Temp Condition",
+    "Value": "Depends on power mode",
+    "Raw Extracted Value": "Depends on power mode",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "Identity",
+    "Attribute": "Manufacturer",
+    "Value": "Vecow",
+    "Raw Extracted Value": "Vecow",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "Identity",
+    "Attribute": "Product Line",
+    "Value": "Vecow EAC-2000",
+    "Raw Extracted Value": "Vecow EAC-2000",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "Identity",
+    "Attribute": "Lifecycle Status",
+    "Value": "Active",
+    "Raw Extracted Value": "Active",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "Ecosystem",
+    "Attribute": "Marketplace Listings",
+    "Value": "NVIDIA Jetson Marketplace",
+    "Raw Extracted Value": "NVIDIA Jetson Marketplace",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "Ecosystem",
+    "Attribute": "Partner Programs",
+    "Value": "NVIDIA Jetson Partner Network",
+    "Raw Extracted Value": "NVIDIA Jetson Partner Network",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "Compliance",
+    "Attribute": "Certifications",
+    "Value": "CE, FCC, EN50155, EN50121-3-2",
+    "Raw Extracted Value": "CE, FCC, EN50155, EN50121-3-2",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "Mechanical",
+    "Attribute": "Weight",
+    "Value": "1,300 g",
+    "Raw Extracted Value": "1,300 g",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 1,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "Mechanical",
+    "Attribute": "Shock Rating",
+    "Value": "MIL-STD-810G, Method 516.7, Procedure I",
+    "Raw Extracted Value": "MIL-STD-810G, Method 516.7, Procedure I",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "Mechanical",
+    "Attribute": "Dimensions",
+    "Value": "106.2 × 150 × 62 mm",
+    "Raw Extracted Value": "106.2 × 150 × 62 mm",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "Mechanical",
+    "Attribute": "Mounting Type",
+    "Value": "Wall mount, DIN rail",
+    "Raw Extracted Value": "Wall mount, DIN rail",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "Mechanical",
+    "Attribute": "Vibration Rating",
+    "Value": "MIL-STD-810G, Method 514.7, Procedure I, Category 4",
+    "Raw Extracted Value": "MIL-STD-810G, Method 514.7, Procedure I, Category 4",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "Application",
+    "Attribute": "Application Domains",
+    "Value": "railway",
+    "Raw Extracted Value": "railway",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "Performance",
+    "Attribute": "Max AI Performance (TOPS)",
+    "Value": "21 TOPS",
+    "Raw Extracted Value": "21 TOPS",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "Performance",
+    "Attribute": "Max FP32 TFLOPS",
+    "Value": "0.845 TFLOPS",
+    "Raw Extracted Value": "0.845 TFLOPS",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "Connectivity",
+    "Attribute": "Cellular",
+    "Value": "5G",
+    "Raw Extracted Value": "5G",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Platforms",
+    "Value": "NVIDIA Jetson",
+    "Raw Extracted Value": "NVIDIA Jetson",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "Compatibility",
+    "Attribute": "Compute Module Families",
+    "Value": "Jetson Xavier NX",
+    "Raw Extracted Value": "Jetson Xavier NX",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  },
+  {
+    "Product Name": "EAC-2100",
+    "Spec Type": "Environmental",
+    "Attribute": "Humidity Rating",
+    "Value": "5% ~ 95% non-condensing",
+    "Raw Extracted Value": "5% ~ 95% non-condensing",
+    "Source File": "Vecow_EAC_2100_datasheet.pdf",
+    "Page": 2,
+    "Extraction": "PyMuPDF table detection"
+  }
+]
